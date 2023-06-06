@@ -126,7 +126,7 @@
     width: 40px;
     margin: 0px 4px;
     border-radius: 100%;
-    background-image: url(images/myDp.jpg);
+    background-image: url(images/owner.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     /* background-color: rgb(7, 92, 167); */
@@ -395,7 +395,7 @@
 }
 
 #story-1 {
-    background-image: url(images/myDp.jpg);
+    background-image: url(images/owner.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -450,7 +450,7 @@
     width: 40px;
     /* background-color: rgb(7, 92, 167); */
     border-radius: 100%;
-    background-image: url(images/myDp.jpg);
+    background-image: url(images/owner.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     transition: 00.25s;
@@ -1072,7 +1072,7 @@
     height: 35px;
     width: 35px;
     border-radius: 100%;
-    background-image: url(images/myDp.jpg);
+    background-image: url(images/owner.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     /* background-color: rgb(7, 92, 167); */
